@@ -1,0 +1,252 @@
+# PROJETO COMPLETO: JOIAS FÊNIX — LUXURY JEWELRY STORE
+
+Desenvolva uma plataforma web completa e profissional para a marca JOIAS FÊNIX, utilizando como referência visual a imagem do Instagram @joiasfenix_ofic_brasil enviada anteriormente.
+
+O projeto deve ser funcional, responsivo e preparado para publicação na internet.
+
+## 1. TECNOLOGIAS
+
+Utilize:
+- HTML5
+- CSS3
+- JavaScript moderno
+- Node.js
+- Express.js
+- Banco de dados SQLite
+- API de integração com WhatsApp
+- GitHub para versionamento.
+
+Organize o projeto com código limpo, separado por arquivos e pastas.
+
+## 2. IDENTIDADE VISUAL
+
+Nome: JOIAS FÊNIX.
+
+Slogan: Um brilho a mais.
+
+Estética:
+- Preto profundo (#080808).
+- Dourado elegante (#D4AF37).
+- Branco sofisticado.
+- Detalhes metálicos.
+- Efeitos de iluminação delicados.
+- Tipografia moderna e luxuosa.
+
+A aparência deve transmitir exclusividade, sofisticação e confiança.
+
+## 3. PÁGINA INICIAL
+
+Criar uma página inicial com:
+- Logotipo da Joias Fênix.
+- Menu de navegação.
+- Banner principal com fotografia de joias.
+- Frase: "Descubra o brilho que combina com você".
+- Botão Explorar coleção.
+- Botão Agendar atendimento.
+- Coleções em destaque.
+- Seção de novidades.
+- Rodapé profissional.
+
+## 4. CATÁLOGO INTERATIVO
+
+Criar catálogo com:
+- Anéis.
+- Alianças.
+- Colares.
+- Pulseiras.
+- Brincos.
+- Ouro 18K.
+- Prata 925.
+
+Cada produto deverá possuir:
+- Identificador único.
+- Nome.
+- Fotografia.
+- Descrição.
+- Material.
+- Preço.
+- Disponibilidade.
+- Categoria.
+- Botão de detalhes.
+- Botão de agendamento.
+
+Adicionar pesquisa, filtros, favoritos e galeria de imagens.
+
+## 5. AGENDAMENTO DE COMPRA
+
+Não implementar pagamento online.
+
+Criar sistema de agendamento presencial.
+
+O cliente deverá:
+1. Escolher uma joia.
+2. Visualizar os detalhes.
+3. Informar nome.
+4. Informar telefone.
+5. Escolher data.
+6. Escolher horário.
+7. Confirmar solicitação.
+
+Após confirmar, gerar mensagem automática para WhatsApp com os dados do cliente e da joia escolhida.
+
+## 6. WHATSAPP
+
+Adicionar botão flutuante em todas as páginas.
+
+Criar integração com número configurável pelo administrador.
+
+Mensagem:
+
+"Olá! Sou cliente da Joias Fênix. Gostaria de agendar um atendimento para conhecer a joia [PRODUTO] e realizar minha compra presencialmente."
+
+## 7. PAINEL ADMINISTRATIVO
+
+Criar painel em:
+
+/admin
+
+Credenciais:
+- Usuário: admin.
+- Senha: definida através da variável ADMIN_PASSWORD.
+
+O painel deverá permitir:
+
+- Login seguro.
+- Adicionar produtos.
+- Editar produtos.
+- Excluir produtos.
+- Enviar fotografias.
+- Alterar preços.
+- Controlar disponibilidade.
+- Gerenciar categorias.
+- Consultar agendamentos.
+- Atualizar WhatsApp.
+- Alterar informações da loja.
+
+Implementar autenticação com sessões seguras, proteção das rotas administrativas, validação dos dados e proteção contra tentativas excessivas de login.
+
+Não deixar senhas fixas no código.
+
+## 8. BANCO DE DADOS
+
+Criar tabelas para:
+
+PRODUCTS:
+- id
+- name
+- description
+- category
+- material
+- price
+- image
+- available
+- created_at
+
+APPOINTMENTS:
+- id
+- customer_name
+- phone
+- product_id
+- appointment_date
+- appointment_time
+- status
+- created_at
+
+SETTINGS:
+- id
+- whatsapp
+- store_address
+- instagram
+- opening_hours
+
+## 9. RESPONSIVIDADE
+
+Prioridade máxima para:
+- iPhone.
+- Android.
+- Tablets.
+- Computadores.
+
+Criar menu adaptado para celular, imagens otimizadas, navegação fluida e botões grandes.
+
+## 10. ESTRUTURA DE ARQUIVOS
+
+Entregar o projeto organizado assim:
+
+joias-fenix/
+├── public/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── app.js
+│   ├── images/
+│   └── admin/
+│       ├── index.html
+│       ├── admin.css
+│       └── admin.js
+├── database/
+│   └── database.js
+├── uploads/
+├── server.js
+├── package.json
+├── .env.example
+├── .gitignore
+└── README.md
+
+## 11. SEGURANÇA
+
+- Validar informações recebidas.
+- Proteger o painel administrativo.
+- Não expor senhas.
+- Utilizar variáveis de ambiente.
+- Proteger uploads.
+- Utilizar consultas parametrizadas no banco de dados.
+- Implementar controle de sessão.
+
+## 12. INSTALAÇÃO
+
+O projeto deverá permitir instalação com:
+
+npm install
+
+Criar um arquivo .env com as configurações necessárias.
+
+Exemplo de inicialização:
+
+ADMIN_PASSWORD="defina_uma_senha_forte"
+PORT=4173
+
+Iniciar:
+
+npm start
+
+A loja deverá abrir na rota principal e o painel administrativo em /admin.
+
+## 13. PUBLICAÇÃO
+
+Preparar o projeto para publicação em hospedagem compatível com Node.js.
+
+Criar instruções detalhadas para:
+- Enviar o código ao GitHub.
+- Configurar as variáveis de ambiente.
+- Publicar o servidor.
+- Configurar domínio.
+- Testar o catálogo.
+- Testar o painel administrativo.
+- Testar os agendamentos.
+
+ATENÇÃO: GitHub Pages não executa Node.js. Não apresentar o painel administrativo como funcional no GitHub Pages sem um backend hospedado separadamente.
+
+## 14. RESULTADO FINAL
+
+Entregar TODOS os arquivos com código completo e funcional.
+
+Não utilizar pseudocódigo.
+Não deixar funções vazias.
+Não entregar apenas demonstrações visuais.
+Não omitir arquivos importantes.
+
+Criar uma experiência de compra presencial premium, com catálogo elegante, painel administrativo funcional e agendamento pelo WhatsApp.
+
+A Joias Fênix deve parecer uma joalheria internacional de luxo, com uma experiência digital impecável.
